@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ethanmayondo_bot.twa",
+        "sha256_cert_fingerprints": ["AE:ED:45:2F:D9:5F:37:A4:40:1E:4B:52:EA:21:5A:1F:16:45:B3:3E:62:B1:81:AB:61:20:40:35:21:57:2E:65"]
+      }
+    }]
 
